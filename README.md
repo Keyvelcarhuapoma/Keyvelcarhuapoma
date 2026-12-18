@@ -99,3 +99,9 @@ Panel de servicios de TI con vistas de gestión y reportes ejecutivos.
 [Explorar el repositorio ↗](https://github.com/Keyvelcarhuapoma/tecnoservicios-itil4)
 
 </details>
+
+## Radar de contribuciones
+
+[![Radar con las contribuciones de las últimas doce semanas. Abrir el historial en GitHub.](https://raw.githubusercontent.com/Keyvelcarhuapoma/Keyvelcarhuapoma/radar-publico/radar.svg)](https://github.com/Keyvelcarhuapoma?tab=overview#js-contribution-activity)
+
+Cada barra reúne siete días de actividad. El ámbar marca el máximo del período.

@@ -1,0 +1,25 @@
+name: Actualizar radar público
+on:
+  schedule:
+    - cron: '43 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-publico
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/radar.mjs "$RUNNER_TEMP/radar.svg"
+      - name: Guardar el gráfico en su rama de recursos
+        run: |
+          git fetch origin radar-publico
+          git switch --detach FETCH_HEAD
+          cp "$RUNNER_TEMP/radar.svg" radar.svg
+          if ! git diff --quiet -- radar.svg; then
+            git add radar.svg
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Actualizar el radar de contribuciones'
+            git push origin HEAD:radar-publico
+          fi
