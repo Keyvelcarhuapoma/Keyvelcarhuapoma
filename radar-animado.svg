@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 275" role="img" aria-labelledby="title desc">
 <title id="title">Radar animado de contribuciones</title>
-<desc id="desc">Últimas 12 semanas. 14 contribuciones en 6 días activos. Totales por semana: 0, 0, 6, 0, 0, 0, 0, 2, 0, 2, 0, 4.</desc>
+<desc id="desc">Últimas 12 semanas. 16 contribuciones en 6 días activos. Totales por semana: 0, 0, 6, 0, 0, 0, 0, 2, 0, 2, 0, 6.</desc>
 <defs>
   <linearGradient id="trail"><stop stop-color="#46e4ce" stop-opacity="0"/><stop offset="1" stop-color="#46e4ce" stop-opacity=".32"/></linearGradient>
   <clipPath id="plot"><rect x="32" y="115" width="736" height="98"/></clipPath>
@@ -18,7 +18,7 @@ text{font-family:system-ui,sans-serif}.tick{font-size:12px;fill:#c3d0db}.count{f
 <rect width="800" height="275" rx="16" fill="#111d2c"/>
 <path d="M24 26h13l5-9 6 20 6-12h12" fill="none" stroke="#ffbd67" stroke-width="3"/>
 <text x="78" y="32" font-size="16" letter-spacing="2" fill="#ffcf91">RADAR DE ACTIVIDAD</text>
-<text x="34" y="80" fill="#fff1dd" font-size="30" font-weight="700">14 contribuciones</text>
+<text x="34" y="80" fill="#fff1dd" font-size="30" font-weight="700">16 contribuciones</text>
 <text x="36" y="105" fill="#c3d0db" font-size="15">6 días activos · 12 semanas hasta el 18 dic de 2026</text>
 <path d="M34 135H766 M34 172H766" stroke="#263447" stroke-dasharray="3 6"/>
 <path d="M34 210H766" stroke="#45556b"/>
@@ -101,10 +101,10 @@ text{font-family:system-ui,sans-serif}.tick{font-size:12px;fill:#c3d0db}.count{f
     <text x="688" y="231" text-anchor="middle" class="tick">5 dic</text>
   </g>
 <g>
-    <title>12 dic – 18 dic · 4 contribuciones</title>
-    <rect x="731" y="158" width="40" height="51" rx="3" fill="#67c7bf"/>
-    
-    <text x="751" y="150" text-anchor="middle" class="count">4</text>
+    <title>12 dic – 18 dic · 6 contribuciones</title>
+    <rect x="731" y="133" width="40" height="76" rx="3" fill="#e8a851"/>
+    <rect class="echo" style="animation-delay:7.815s" x="729" y="131" width="44" height="80" rx="5" fill="#ffcc78" stroke="#ffebaf" stroke-width="2"/>
+    <text x="751" y="125" text-anchor="middle" class="count">6</text>
     <text x="751" y="231" text-anchor="middle" class="tick">12 dic</text>
   </g>
 <circle cx="40" cy="255" r="5" fill="#ffbd67"/><text x="53" y="260" class="tick">Semana con más actividad</text>
