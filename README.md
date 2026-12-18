@@ -1,8 +1,15 @@
-# ❯ Keyvel Joel Carhuapoma Paico
+[![Keyvel Carhuapoma ante su terminal de programación. Entrar al selector de misiones.](assets/portada.jpg)](https://keyvelcarhuapoma.github.io/Keyvelcarhuapoma/)
 
-`@Keyvelcarhuapoma` · Desarrollo web, telemetría y análisis de datos
+**[▶ Entrar al selector de misiones](https://keyvelcarhuapoma.github.io/Keyvelcarhuapoma/)** · Elige un proyecto con las flechas y pulsa **Enter** para explorar su ficha.
 
-Construyo aplicaciones que conectan interfaces, servicios y datos. En estos proyectos puedes recorrer una API de gestión corporativa, seguir métricas desde un agente en Go hasta un panel web y explorar indicadores del Seguro Integral de Salud.
+## Áreas y tecnologías
+
+- **Backend** · Java, Spring Boot, Node.js, Express, Python y FastAPI
+- **Frontend** · JavaScript, TypeScript, Angular, React y Next.js
+- **Datos** · PostgreSQL, Supabase, SQL Server, SSIS y Power BI
+- **Telemetría y predicción** · Go, InfluxDB, k6, XGBoost y scikit-learn
+
+![Python, Go, Java, Spring, Node.js, JavaScript, TypeScript, React, Angular, Next.js, PostgreSQL y Supabase](assets/tecnologias.svg)
 
 ## ★ Proyectos destacados
 
