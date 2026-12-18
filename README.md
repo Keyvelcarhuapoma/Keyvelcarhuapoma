@@ -102,6 +102,6 @@ Panel de servicios de TI con vistas de gestión y reportes ejecutivos.
 
 ## Radar de contribuciones
 
-[![Radar con las contribuciones de las últimas doce semanas. Abrir el historial en GitHub.](https://raw.githubusercontent.com/Keyvelcarhuapoma/Keyvelcarhuapoma/radar-publico/radar.svg?v=2)](https://github.com/Keyvelcarhuapoma?tab=overview#js-contribution-activity)
+[![Radar con las contribuciones de las últimas doce semanas. Abrir el historial en GitHub.](https://raw.githubusercontent.com/Keyvelcarhuapoma/Keyvelcarhuapoma/radar-publico/radar-animado.svg)](https://github.com/Keyvelcarhuapoma?tab=overview#js-contribution-activity)
 
 Cada barra reúne siete días. El pulso turquesa recorre las doce semanas y las de mayor actividad se iluminan en ámbar.
