@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 275" role="img" aria-labelledby="title desc">
 <title id="title">Radar animado de contribuciones</title>
-<desc id="desc">Últimas 12 semanas. 16 contribuciones en 6 días activos. Totales por semana: 0, 0, 6, 0, 0, 0, 1, 1, 0, 2, 0, 6.</desc>
+<desc id="desc">Últimas 12 semanas. 16 contribuciones en 6 días activos. Totales por semana: 0, 0, 6, 0, 0, 0, 2, 0, 2, 0, 0, 6.</desc>
 <defs>
   <linearGradient id="trail"><stop stop-color="#46e4ce" stop-opacity="0"/><stop offset="1" stop-color="#46e4ce" stop-opacity=".32"/></linearGradient>
   <clipPath id="plot"><rect x="32" y="115" width="736" height="98"/></clipPath>
@@ -19,93 +19,93 @@ text{font-family:system-ui,sans-serif}.tick{font-size:12px;fill:#c3d0db}.count{f
 <path d="M24 26h13l5-9 6 20 6-12h12" fill="none" stroke="#ffbd67" stroke-width="3"/>
 <text x="78" y="32" font-size="16" letter-spacing="2" fill="#ffcf91">RADAR DE ACTIVIDAD</text>
 <text x="34" y="80" fill="#fff1dd" font-size="30" font-weight="700">16 contribuciones</text>
-<text x="36" y="105" fill="#c3d0db" font-size="15">6 días activos · 12 semanas hasta el 22 dic de 2026</text>
+<text x="36" y="105" fill="#c3d0db" font-size="15">6 días activos · 12 semanas hasta el 23 dic de 2026</text>
 <path d="M34 135H766 M34 172H766" stroke="#263447" stroke-dasharray="3 6"/>
 <path d="M34 210H766" stroke="#45556b"/>
 <g clip-path="url(#plot)"><g class="beam"><rect x="-15" y="115" width="47" height="98" fill="url(#trail)"/><path d="M32 115v98" stroke="#89fff0" stroke-width="2"/></g></g>
 <g>
-    <title>30 sept – 6 oct · 0 contribuciones</title>
+    <title>1 oct – 7 oct · 0 contribuciones</title>
     <rect x="38" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
     <text x="58" y="201" text-anchor="middle" class="count">0</text>
-    <text x="58" y="231" text-anchor="middle" class="tick">30 sept</text>
+    <text x="58" y="231" text-anchor="middle" class="tick">1 oct</text>
   </g>
 <g>
-    <title>7 oct – 13 oct · 0 contribuciones</title>
+    <title>8 oct – 14 oct · 0 contribuciones</title>
     <rect x="101" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
     <text x="121" y="201" text-anchor="middle" class="count">0</text>
-    <text x="121" y="231" text-anchor="middle" class="tick">7 oct</text>
+    <text x="121" y="231" text-anchor="middle" class="tick">8 oct</text>
   </g>
 <g>
-    <title>14 oct – 20 oct · 6 contribuciones</title>
+    <title>15 oct – 21 oct · 6 contribuciones</title>
     <rect x="164" y="133" width="40" height="76" rx="3" fill="#e8a851"/>
     <rect class="echo" style="animation-delay:1.652s" x="162" y="131" width="44" height="80" rx="5" fill="#ffcc78" stroke="#ffebaf" stroke-width="2"/>
     <text x="184" y="125" text-anchor="middle" class="count">6</text>
-    <text x="184" y="231" text-anchor="middle" class="tick">14 oct</text>
+    <text x="184" y="231" text-anchor="middle" class="tick">15 oct</text>
   </g>
 <g>
-    <title>21 oct – 27 oct · 0 contribuciones</title>
+    <title>22 oct – 28 oct · 0 contribuciones</title>
     <rect x="227" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
     <text x="247" y="201" text-anchor="middle" class="count">0</text>
-    <text x="247" y="231" text-anchor="middle" class="tick">21 oct</text>
+    <text x="247" y="231" text-anchor="middle" class="tick">22 oct</text>
   </g>
 <g>
-    <title>28 oct – 3 nov · 0 contribuciones</title>
+    <title>29 oct – 4 nov · 0 contribuciones</title>
     <rect x="290" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
     <text x="310" y="201" text-anchor="middle" class="count">0</text>
-    <text x="310" y="231" text-anchor="middle" class="tick">28 oct</text>
+    <text x="310" y="231" text-anchor="middle" class="tick">29 oct</text>
   </g>
 <g>
-    <title>4 nov – 10 nov · 0 contribuciones</title>
+    <title>5 nov – 11 nov · 0 contribuciones</title>
     <rect x="353" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
     <text x="373" y="201" text-anchor="middle" class="count">0</text>
-    <text x="373" y="231" text-anchor="middle" class="tick">4 nov</text>
+    <text x="373" y="231" text-anchor="middle" class="tick">5 nov</text>
   </g>
 <g>
-    <title>11 nov – 17 nov · 1 contribuciones</title>
-    <rect x="416" y="196" width="40" height="13" rx="3" fill="#67c7bf"/>
+    <title>12 nov – 18 nov · 2 contribuciones</title>
+    <rect x="416" y="184" width="40" height="25" rx="3" fill="#67c7bf"/>
     
-    <text x="436" y="188" text-anchor="middle" class="count">1</text>
-    <text x="436" y="231" text-anchor="middle" class="tick">11 nov</text>
+    <text x="436" y="176" text-anchor="middle" class="count">2</text>
+    <text x="436" y="231" text-anchor="middle" class="tick">12 nov</text>
   </g>
 <g>
-    <title>18 nov – 24 nov · 1 contribuciones</title>
-    <rect x="479" y="196" width="40" height="13" rx="3" fill="#67c7bf"/>
+    <title>19 nov – 25 nov · 0 contribuciones</title>
+    <rect x="479" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
-    <text x="499" y="188" text-anchor="middle" class="count">1</text>
-    <text x="499" y="231" text-anchor="middle" class="tick">18 nov</text>
+    <text x="499" y="201" text-anchor="middle" class="count">0</text>
+    <text x="499" y="231" text-anchor="middle" class="tick">19 nov</text>
   </g>
 <g>
-    <title>25 nov – 1 dic · 0 contribuciones</title>
-    <rect x="542" y="209" width="40" height="2" rx="3" fill="#415368"/>
+    <title>26 nov – 2 dic · 2 contribuciones</title>
+    <rect x="542" y="184" width="40" height="25" rx="3" fill="#67c7bf"/>
     
-    <text x="562" y="201" text-anchor="middle" class="count">0</text>
-    <text x="562" y="231" text-anchor="middle" class="tick">25 nov</text>
+    <text x="562" y="176" text-anchor="middle" class="count">2</text>
+    <text x="562" y="231" text-anchor="middle" class="tick">26 nov</text>
   </g>
 <g>
-    <title>2 dic – 8 dic · 2 contribuciones</title>
-    <rect x="605" y="184" width="40" height="25" rx="3" fill="#67c7bf"/>
+    <title>3 dic – 9 dic · 0 contribuciones</title>
+    <rect x="605" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
-    <text x="625" y="176" text-anchor="middle" class="count">2</text>
-    <text x="625" y="231" text-anchor="middle" class="tick">2 dic</text>
+    <text x="625" y="201" text-anchor="middle" class="count">0</text>
+    <text x="625" y="231" text-anchor="middle" class="tick">3 dic</text>
   </g>
 <g>
-    <title>9 dic – 15 dic · 0 contribuciones</title>
+    <title>10 dic – 16 dic · 0 contribuciones</title>
     <rect x="668" y="209" width="40" height="2" rx="3" fill="#415368"/>
     
     <text x="688" y="201" text-anchor="middle" class="count">0</text>
-    <text x="688" y="231" text-anchor="middle" class="tick">9 dic</text>
+    <text x="688" y="231" text-anchor="middle" class="tick">10 dic</text>
   </g>
 <g>
-    <title>16 dic – 22 dic · 6 contribuciones</title>
+    <title>17 dic – 23 dic · 6 contribuciones</title>
     <rect x="731" y="133" width="40" height="76" rx="3" fill="#e8a851"/>
     <rect class="echo" style="animation-delay:7.815s" x="729" y="131" width="44" height="80" rx="5" fill="#ffcc78" stroke="#ffebaf" stroke-width="2"/>
     <text x="751" y="125" text-anchor="middle" class="count">6</text>
-    <text x="751" y="231" text-anchor="middle" class="tick">16 dic</text>
+    <text x="751" y="231" text-anchor="middle" class="tick">17 dic</text>
   </g>
 <circle cx="40" cy="255" r="5" fill="#ffbd67"/><text x="53" y="260" class="tick">Semana con más actividad</text>
 </svg>
